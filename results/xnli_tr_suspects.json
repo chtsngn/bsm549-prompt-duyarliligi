@@ -1,0 +1,200 @@
+[
+ {
+  "id": "xnli-0037",
+  "gold": "entailment",
+  "tr_pred": "neutral/neutral",
+  "en_p": "But they were divided about like who were the field hands and who were the house kids, it was kind of--",
+  "en_h": "They couldn't agree about who was a field hand and who belonged in the house.",
+  "tr_p": "Ama onlar, tarla çocukları ve ev çocukları olarak bölündüler, bir çeşit ...",
+  "tr_h": "Kimin tarla işçisi ve kimin evin sahibi olduğu konusunda anlaşamadılar."
+ },
+ {
+  "id": "xnli-0150",
+  "gold": "contradiction",
+  "tr_pred": "neutral/neutral",
+  "en_p": "I'm covering the same stuff.",
+  "en_h": "I cover completely new material.",
+  "tr_p": "Aynı şeylerden sorumluyum.",
+  "tr_h": "Yepyeni bir malzemeyi kaplıyorum."
+ },
+ {
+  "id": "xnli-0681",
+  "gold": "entailment",
+  "tr_pred": "neutral/neutral",
+  "en_p": "oh i see well i like the atmosphere myself",
+  "en_h": "I do like the vibe myself.",
+  "tr_p": "oh ben şey atmosferi kendim gibi görüyorum",
+  "tr_h": "Ortamı kendim de seviyorum."
+ },
+ {
+  "id": "xnli-0757",
+  "gold": "entailment",
+  "tr_pred": "contradiction/contradiction",
+  "en_p": "and uh gosh sticks in my mind he paid eighteen hundred dollars for a parrot and that was just mind boggling",
+  "en_h": "I could not believe he paid $1800 for a parrot.",
+  "tr_p": "ve ah tanrım aklıma takılıp duruyor bir papağan için 800 dolar ödedi ve bu akıllara durgunluk vericiydi",
+  "tr_h": "Bir papağan için 1800 dollar ödediğine inananamadım."
+ },
+ {
+  "id": "xnli-0777",
+  "gold": "entailment",
+  "tr_pred": "neutral/neutral",
+  "en_p": "and uh he snapped he snapped out of it he uh he was probably uh say ninety five percent himself",
+  "en_h": "After he snapped out of it he seemed to be himself again.",
+  "tr_p": "Ve o çıt çekti onun içinden kopardı, muhtemelen onun yüzde doksan beşi olduğunu söyledi.",
+  "tr_h": "Kendine geldikten sonra tekrar kendisi gibi göründü."
+ },
+ {
+  "id": "xnli-0979",
+  "gold": "contradiction",
+  "tr_pred": "neutral/neutral",
+  "en_p": "yeah that's another thing i don't understand is is is things like selling technology and uh even military hardware to foreign governments and then forgiving their debt",
+  "en_h": "It makes total sense to sell off secrets to other countries for nothing in return.",
+  "tr_p": "evet, anlamadığım başka bir şey de, teknoloji satıyor ve yabancı hükümetlere askeri donanım bile satıyor ve sonra borçlarını bağışlıyor.",
+  "tr_h": "Karşılığında hiçbir şey almadan gizli bilgileri diğer ülkelere vermek gerçekten çok mantıklı."
+ },
+ {
+  "id": "xnli-1052",
+  "gold": "contradiction",
+  "tr_pred": "neutral/neutral",
+  "en_p": "The remaining dimensions are imagined as curled up on the Planck length scale in what are called  Calabi-Yau  spaces, or more generally, compactified moduli.",
+  "en_h": "Calabi-Yau spaces are spread out a ton.",
+  "tr_p": "Kalan boyutlar, Calabi-Yau uzayları veya daha genel olarak kompaktlaştırılmış modüller olarak adlandırılan Planck uzunluk ölçeğinde kıvrılmış olarak düşünülebilir.",
+  "tr_h": "Calabi-Yau alanları çok fazla yaygın."
+ },
+ {
+  "id": "xnli-1777",
+  "gold": "entailment",
+  "tr_pred": "neutral/neutral",
+  "en_p": "‘Twill be a kindness, so it will.   For a moment she stood before him with quickened breathing, the colour ebbing and flowing in her cheeks.",
+  "en_h": "She was out of breath and looking flustered for a moment.",
+  "tr_p": "T bir nezaket olacaktır, yani olacaktır. Bir an için, daha hızlı nefes alıp, yanaklarında ebediyen ve akan bir renkle onun önünde durdu.",
+  "tr_h": "Nefes nefeseydi ve bir an için paniklemiş görünüyordu."
+ },
+ {
+  "id": "xnli-2002",
+  "gold": "contradiction",
+  "tr_pred": "neutral/neutral",
+  "en_p": "Yet she had not been coming out, for her back was towards him, and she was moving in the same direction.",
+  "en_h": "She was walking towards him, coming to a halt once near.",
+  "tr_p": "Yine de dışarı çıkmıyordu, çünkü sırtına doğru ve aynı yöne doğru ilerliyordu.",
+  "tr_h": "Yılda bir kez bir durağa gelerek ona doğru yürüyordu."
+ },
+ {
+  "id": "xnli-2200",
+  "gold": "entailment",
+  "tr_pred": "neutral/neutral",
+  "en_p": "In horse-drawn carts you visit costumed villagers tilling and harvesting, sheep-shearing, grinding flour in the mill, weaving, and fashioning horseshoes in the smithy.",
+  "en_h": "There are people dressed up in the village.",
+  "tr_p": "At arabalarıyla, toprağı süren ve ekin biçen, koyun kırpan, değirmende un öğüten, dokuyan ve demirhanede nal tasarlayan kostüm giymiş köylüleri ziyaret edersiniz.",
+  "tr_h": "Köyde iyi giyinen insanlar var."
+ },
+ {
+  "id": "xnli-2292",
+  "gold": "contradiction",
+  "tr_pred": "entailment/neutral",
+  "en_p": "Plans to house parliament here after Independence came to nothing",
+  "en_h": "The Parliament is located here.",
+  "tr_p": "Buradaki ev parlementosu planları bağımsızlıktan sonra hiçbir işe yaramadı.",
+  "tr_h": "Parlamento burada yer alıyor."
+ },
+ {
+  "id": "xnli-2419",
+  "gold": "entailment",
+  "tr_pred": "neutral/neutral",
+  "en_p": "Madrid's collection of Spanish Old Masters Vealazquez, El Greaco, Goya, Zurabaran, and more is unarivalled in the world.",
+  "en_h": "Madrid has the best collection",
+  "tr_p": "Madrid'in İspanyol Eski Ustaları Velazquez, El Greco, Goya, Zurbaran ve daha pek çok topluluğu dünya çapında görülmez.",
+  "tr_h": "Madrid en iyi koleksiyona sahiptir."
+ },
+ {
+  "id": "xnli-2571",
+  "gold": "entailment",
+  "tr_pred": "neutral/neutral",
+  "en_p": "This allowed demonstrations of the design before the companies made more costly investments in manufacturing equipment and tooling to build production representative prototypes for the demonstration phase.",
+  "en_h": "Then they could show how the design worked.",
+  "tr_p": "Bu, tasarımın şirketler için yapılan sunumlarını daha çok daha maliyetli hale getirdi, sunum aşaması için ürünün temsili prototipini oluşturmak için üretim ekipmanları ve kalıpları yatırımları gerektirdi.",
+  "tr_h": "O zaman tasarımın nasıl çalıştığını gösterebilirler."
+ },
+ {
+  "id": "xnli-3127",
+  "gold": "neutral",
+  "tr_pred": "contradiction/contradiction",
+  "en_p": "PDBs were not routinely briefed to congressional leaders, though this item could have been in some other intelligence briefing.",
+  "en_h": "Congressional leaders received briefings at least once a week.",
+  "tr_p": "PDB'ler, bu öğenin başka bir istihbarat özetinde olmasına rağmen, rutin olarak kongre liderlerine brifing verilmemiştir.",
+  "tr_h": "Kongre liderleri haftada en az bir kez brifing aldı."
+ },
+ {
+  "id": "xnli-3456",
+  "gold": "contradiction",
+  "tr_pred": "neutral/neutral",
+  "en_p": "Many PAPD officers were on the ground floors of the complex-some assisting in evacuation, others manning the PAPD desk in 5 WTC or assisting at lobby command posts.",
+  "en_h": "The PAPD was nowhere to be found at 5 WTC.",
+  "tr_p": "NYPD memurlarının birçoğu kompleksin zemin katındaydı, bazıları tahliyeye yardım ederken, bazıları da 5 WTC masasını idare ediyor ya da lobi komuta yerinde yardım ediyorlardı.",
+  "tr_h": "5 WTC'de PAPD bulunamıyordu."
+ },
+ {
+  "id": "xnli-3989",
+  "gold": "entailment",
+  "tr_pred": "neutral/neutral",
+  "en_p": "This is extremely important to the long-term survival of elephants in human care, as well as the wild.",
+  "en_h": "This will help elephants everywhere.",
+  "tr_p": "Bu, fillerin insanların bakımında uzun süreli olarak hayatta kalmaları için olduğu kadar vahşi yaşamları için de son derece önemlidir.",
+  "tr_h": "Bu, fillere heryerde yardımcı olacak."
+ },
+ {
+  "id": "xnli-4153",
+  "gold": "entailment",
+  "tr_pred": "neutral/contradiction",
+  "en_p": "This is the ultimate Republican fallback.",
+  "en_h": "This is the ultimate Republican resort.",
+  "tr_p": "Bu kaçınılmaz Cumhuriyetçi gerilemedir.",
+  "tr_h": "Bu en üst düzey Cumhuriyet otelidir."
+ },
+ {
+  "id": "xnli-4326",
+  "gold": "entailment",
+  "tr_pred": "neutral/neutral",
+  "en_p": "To sing good fortune to come to those I fear for,",
+  "en_h": "For those people I am afraid for I hope they have good fortune.",
+  "tr_p": "Korktuğum şeylerle yüzleşmek için iyi şansı söylemek,",
+  "tr_h": "Korktuğum insanlar için umarım iyi bir servete sahip olurlar."
+ },
+ {
+  "id": "xnli-4465",
+  "gold": "entailment",
+  "tr_pred": "contradiction/contradiction",
+  "en_p": "That sits in shadow of Apollo's tree.",
+  "en_h": "The place where it sits is in a shadow made from Apollo's tree.",
+  "tr_p": "Bu Apollon ağacının gölgesinde oturuyor.",
+  "tr_h": "Oturduğu yer, Apollon ağacından yapılmış bir gölgedir."
+ },
+ {
+  "id": "xnli-4629",
+  "gold": "contradiction",
+  "tr_pred": "neutral/neutral",
+  "en_p": "Say break, steak, but bleak and streak.",
+  "en_h": "Do not say break.",
+  "tr_p": "Mola, biftek ama kasvetli ve çizgi de.",
+  "tr_h": "Ara deme."
+ },
+ {
+  "id": "xnli-4742",
+  "gold": "entailment",
+  "tr_pred": "neutral/neutral",
+  "en_p": "To the horror of some Western readers, however, he was at least once quoted out of context as having threatened to  bury  America.",
+  "en_h": "It was reported that he wanted to bury America even tho this was not true.",
+  "tr_p": "Bununla birlikte, bazı Batılı okuyucuların dehşetine göre, en azından bir kez Amerika'yı gömmekle tehdit edilen bağlamdan alıntılanmıştı.",
+  "tr_h": "Bu doğru olmamasına rağmen Amerika'yı gömmek istediği bildirildi."
+ },
+ {
+  "id": "xnli-4786",
+  "gold": "contradiction",
+  "tr_pred": "neutral/neutral",
+  "en_p": "Smacks of old fogeyism, does it not?",
+  "en_h": "Seems somewhat like the ideas of reformation and change making, does it not?",
+  "tr_p": "Eski kafalılığın tokatları gibi, değil mi?",
+  "tr_h": "Reformasyon ve değişim yapma fikirleri gibi görünüyor, değil mi?"
+ }
+]

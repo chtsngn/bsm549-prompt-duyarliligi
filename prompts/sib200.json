@@ -1,0 +1,325 @@
+{
+  "task": "sib200",
+  "fields": {
+    "tr": {
+      "text": "metin"
+    },
+    "en": {
+      "text": "text"
+    }
+  },
+  "base": {
+    "tr": {
+      "instructions": "Bu metin hangi konuyla ilgili?",
+      "order": [
+        "science/technology",
+        "travel",
+        "politics",
+        "sports",
+        "health",
+        "entertainment",
+        "geography"
+      ],
+      "options": {
+        "science/technology": [
+          "bilim/teknoloji",
+          "Bilimsel buluşlar, araştırmalar, doğa bilimleri ve teknoloji."
+        ],
+        "travel": [
+          "seyahat",
+          "Seyahat, turizm, ulaşım ve gezilecek yerler."
+        ],
+        "politics": [
+          "siyaset",
+          "Hükümetler, seçimler, siyasetçiler, yasalar ve uluslararası ilişkiler."
+        ],
+        "sports": [
+          "spor",
+          "Sporcular, maçlar, turnuvalar ve spor dalları."
+        ],
+        "health": [
+          "sağlık",
+          "Hastalıklar, tıp, beslenme ve insan sağlığı."
+        ],
+        "entertainment": [
+          "eğlence",
+          "Film, müzik, televizyon, sanat ve ünlüler."
+        ],
+        "geography": [
+          "coğrafya",
+          "Ülkeler, bölgeler, doğal yer şekilleri, iklim ve nüfus."
+        ]
+      }
+    },
+    "en": {
+      "instructions": "What topic is this text about?",
+      "order": [
+        "science/technology",
+        "travel",
+        "politics",
+        "sports",
+        "health",
+        "entertainment",
+        "geography"
+      ],
+      "options": {
+        "science/technology": [
+          "science/technology",
+          "Scientific discoveries, research, natural sciences and technology."
+        ],
+        "travel": [
+          "travel",
+          "Travel, tourism, transport and places to visit."
+        ],
+        "politics": [
+          "politics",
+          "Governments, elections, politicians, laws and international relations."
+        ],
+        "sports": [
+          "sports",
+          "Athletes, matches, tournaments and kinds of sport."
+        ],
+        "health": [
+          "health",
+          "Diseases, medicine, nutrition and human health."
+        ],
+        "entertainment": [
+          "entertainment",
+          "Film, music, television, the arts and celebrities."
+        ],
+        "geography": [
+          "geography",
+          "Countries, regions, natural landforms, climate and population."
+        ]
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "base",
+      "component": "base"
+    },
+    {
+      "id": "instr-1",
+      "component": "instructions",
+      "tr": {
+        "instructions": "Metnin konusunu belirle."
+      },
+      "en": {
+        "instructions": "Identify the topic of the text."
+      }
+    },
+    {
+      "id": "instr-2",
+      "component": "instructions",
+      "tr": {
+        "instructions": "Bu metin en çok hangi konu başlığının altına girer?"
+      },
+      "en": {
+        "instructions": "Which topic heading does this text best fall under?"
+      }
+    },
+    {
+      "id": "instr-3",
+      "component": "instructions",
+      "tr": {
+        "instructions": "Metni oku ve ana konusunu verilen kategorilerden yalnız birine ata."
+      },
+      "en": {
+        "instructions": "Read the text and assign its main subject to exactly one of the given categories."
+      }
+    },
+    {
+      "id": "instr-4",
+      "component": "instructions",
+      "tr": {
+        "instructions": "Konu sınıflandırma görevi: metin hangi kategoriye aittir?"
+      },
+      "en": {
+        "instructions": "Topic classification task: which category does the text belong to?"
+      }
+    },
+    {
+      "id": "crit-1",
+      "component": "criteria",
+      "tr": {
+        "desc": {
+          "science/technology": "Bilim ve teknoloji.",
+          "travel": "Seyahat ve turizm.",
+          "politics": "Siyaset ve yönetim.",
+          "sports": "Spor.",
+          "health": "Sağlık ve tıp.",
+          "entertainment": "Eğlence ve sanat.",
+          "geography": "Coğrafya ve doğa."
+        }
+      },
+      "en": {
+        "desc": {
+          "science/technology": "Science and technology.",
+          "travel": "Travel and tourism.",
+          "politics": "Politics and government.",
+          "sports": "Sports.",
+          "health": "Health and medicine.",
+          "entertainment": "Entertainment and the arts.",
+          "geography": "Geography and nature."
+        }
+      }
+    },
+    {
+      "id": "crit-2",
+      "component": "criteria",
+      "tr": {
+        "desc": {
+          "science/technology": "Metin bilimsel bir konuyu ya da bir teknolojiyi anlatıyor.",
+          "travel": "Metin seyahati, turizmi ya da ulaşımı anlatıyor.",
+          "politics": "Metin hükümetleri, seçimleri, yasaları ya da ülkeler arası ilişkileri anlatıyor.",
+          "sports": "Metin sporcuları, maçları ya da spor karşılaşmalarını anlatıyor.",
+          "health": "Metin hastalıkları, tedavileri ya da sağlıklı yaşamı anlatıyor.",
+          "entertainment": "Metin filmleri, müziği, televizyonu, sanatı ya da ünlüleri anlatıyor.",
+          "geography": "Metin ülkeleri, bölgeleri, doğal yerleri, iklimi ya da nüfusu anlatıyor."
+        }
+      },
+      "en": {
+        "desc": {
+          "science/technology": "The text is about a scientific subject or a technology.",
+          "travel": "The text is about travel, tourism or transport.",
+          "politics": "The text is about governments, elections, laws or relations between countries.",
+          "sports": "The text is about athletes, matches or sporting events.",
+          "health": "The text is about diseases, treatments or healthy living.",
+          "entertainment": "The text is about films, music, television, the arts or celebrities.",
+          "geography": "The text is about countries, regions, natural places, climate or population."
+        }
+      }
+    },
+    {
+      "id": "crit-3",
+      "component": "criteria",
+      "tr": {
+        "desc": {
+          "science/technology": "Bilimsel buluşlar, deneyler, biyoloji, fizik, astronomi, bilgisayarlar ve yeni teknolojiler.",
+          "travel": "Seyahat planları, turizm, havalimanları, oteller, ulaşım araçları ve gezilecek yerler.",
+          "politics": "Hükümetler, devlet başkanları, seçimler, siyasi partiler, yasalar ve diplomasi.",
+          "sports": "Sporcular, takımlar, maçlar, turnuvalar, olimpiyatlar ve oyun kuralları.",
+          "health": "Hastalıklar, tedaviler, ilaçlar, beslenme, egzersiz ve halk sağlığı.",
+          "entertainment": "Filmler, müzik, televizyon, festivaller, sanatçılar ve ünlüler.",
+          "geography": "Ülkeler, kıtalar, dağlar, nehirler, iklim ve nüfus."
+        }
+      },
+      "en": {
+        "desc": {
+          "science/technology": "Scientific discoveries, experiments, biology, physics, astronomy, computers and new technologies.",
+          "travel": "Travel plans, tourism, airports, hotels, means of transport and places to visit.",
+          "politics": "Governments, heads of state, elections, political parties, laws and diplomacy.",
+          "sports": "Athletes, teams, matches, tournaments, the Olympics and the rules of games.",
+          "health": "Diseases, treatments, medicines, nutrition, exercise and public health.",
+          "entertainment": "Films, music, television, festivals, artists and celebrities.",
+          "geography": "Countries, continents, mountains, rivers, climate and population."
+        }
+      }
+    },
+    {
+      "id": "crit-4",
+      "component": "criteria",
+      "tr": {
+        "desc": {
+          "science/technology": "Bilim ve teknoloji haberlerini izleyen birinin ilgisini çekecek bir metin.",
+          "travel": "Seyahate çıkmayı düşünen birinin ilgisini çekecek bir metin.",
+          "politics": "Siyaset ve dünya gündemini izleyen birinin ilgisini çekecek bir metin.",
+          "sports": "Sporu izleyen birinin ilgisini çekecek bir metin.",
+          "health": "Sağlığıyla ilgilenen birinin ilgisini çekecek bir metin.",
+          "entertainment": "Film, müzik ve sanatı izleyen birinin ilgisini çekecek bir metin.",
+          "geography": "Dünyadaki yerleri ve doğayı merak eden birinin ilgisini çekecek bir metin."
+        }
+      },
+      "en": {
+        "desc": {
+          "science/technology": "A text that would interest someone who follows science and technology news.",
+          "travel": "A text that would interest someone planning a trip.",
+          "politics": "A text that would interest someone who follows politics and world affairs.",
+          "sports": "A text that would interest someone who follows sports.",
+          "health": "A text that would interest someone who cares about their health.",
+          "entertainment": "A text that would interest someone who follows films, music and the arts.",
+          "geography": "A text that would interest someone curious about places and nature around the world."
+        }
+      }
+    },
+    {
+      "id": "opt-1",
+      "component": "options",
+      "tr": {
+        "names": {
+          "science/technology": "fen ve teknoloji",
+          "travel": "turizm",
+          "politics": "politika",
+          "sports": "spor dünyası",
+          "health": "tıp",
+          "entertainment": "kültür-sanat",
+          "geography": "yerler ve doğa"
+        }
+      },
+      "en": {
+        "names": {
+          "science/technology": "science & tech",
+          "travel": "tourism",
+          "politics": "government",
+          "sports": "sport",
+          "health": "medicine",
+          "entertainment": "media & arts",
+          "geography": "places & nature"
+        }
+      }
+    },
+    {
+      "id": "opt-2",
+      "component": "options",
+      "tr": {
+        "names": {
+          "science/technology": "A",
+          "travel": "B",
+          "politics": "C",
+          "sports": "D",
+          "health": "E",
+          "entertainment": "F",
+          "geography": "G"
+        }
+      },
+      "en": {
+        "names": {
+          "science/technology": "A",
+          "travel": "B",
+          "politics": "C",
+          "sports": "D",
+          "health": "E",
+          "entertainment": "F",
+          "geography": "G"
+        }
+      }
+    },
+    {
+      "id": "opt-3",
+      "component": "options",
+      "tr": {
+        "order": [
+          "geography",
+          "entertainment",
+          "health",
+          "sports",
+          "politics",
+          "travel",
+          "science/technology"
+        ]
+      },
+      "en": {
+        "order": [
+          "geography",
+          "entertainment",
+          "health",
+          "sports",
+          "politics",
+          "travel",
+          "science/technology"
+        ]
+      }
+    }
+  ]
+}

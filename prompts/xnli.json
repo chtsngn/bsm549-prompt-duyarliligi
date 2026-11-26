@@ -1,0 +1,231 @@
+{
+  "task": "xnli",
+  "fields": {
+    "tr": {
+      "premise": "öncül",
+      "hypothesis": "hipotez"
+    },
+    "en": {
+      "premise": "premise",
+      "hypothesis": "hypothesis"
+    }
+  },
+  "base": {
+    "tr": {
+      "instructions": "Öncül doğruysa hipotez hakkında ne söylenebilir?",
+      "order": [
+        "entailment",
+        "neutral",
+        "contradiction"
+      ],
+      "options": {
+        "entailment": [
+          "gerektirme",
+          "Hipotez öncülden kesin olarak çıkar."
+        ],
+        "neutral": [
+          "nötr",
+          "Hipotez doğru da olabilir yanlış da; öncül karar vermeye yetmez."
+        ],
+        "contradiction": [
+          "çelişki",
+          "Hipotez öncülle çelişir; ikisi birlikte doğru olamaz."
+        ]
+      }
+    },
+    "en": {
+      "instructions": "If the premise is true, what can be said about the hypothesis?",
+      "order": [
+        "entailment",
+        "neutral",
+        "contradiction"
+      ],
+      "options": {
+        "entailment": [
+          "entailment",
+          "The hypothesis definitely follows from the premise."
+        ],
+        "neutral": [
+          "neutral",
+          "The hypothesis may be true or false; the premise is not enough to decide."
+        ],
+        "contradiction": [
+          "contradiction",
+          "The hypothesis contradicts the premise; both cannot be true."
+        ]
+      }
+    }
+  },
+  "variants": [
+    {
+      "id": "base",
+      "component": "base"
+    },
+    {
+      "id": "instr-1",
+      "component": "instructions",
+      "tr": {
+        "instructions": "Öncül ile hipotez arasındaki ilişkiyi belirle."
+      },
+      "en": {
+        "instructions": "Determine the relationship between the premise and the hypothesis."
+      }
+    },
+    {
+      "id": "instr-2",
+      "component": "instructions",
+      "tr": {
+        "instructions": "Öncülde söylenenler hipotezi destekliyor mu, onunla çelişiyor mu, yoksa ikisi de değil mi?"
+      },
+      "en": {
+        "instructions": "Does what the premise says support the hypothesis, contradict it, or neither?"
+      }
+    },
+    {
+      "id": "instr-3",
+      "component": "instructions",
+      "tr": {
+        "instructions": "Öncülü doğru kabul et ve yalnız onun verdiği bilgiye dayanarak hipotezin doğruluğu hakkında hangi sonuca varılabileceğine karar ver."
+      },
+      "en": {
+        "instructions": "Assume the premise is true and, using only the information it gives, decide what can be concluded about whether the hypothesis is true."
+      }
+    },
+    {
+      "id": "instr-4",
+      "component": "instructions",
+      "tr": {
+        "instructions": "Doğal dil çıkarımı görevi: öncül verildiğinde hipotezin durumu nedir?"
+      },
+      "en": {
+        "instructions": "Natural language inference task: given the premise, what is the status of the hypothesis?"
+      }
+    },
+    {
+      "id": "crit-1",
+      "component": "criteria",
+      "tr": {
+        "desc": {
+          "entailment": "Öncül hipotezi doğrular.",
+          "neutral": "Öncül hipotez hakkında karar vermeye yetmez.",
+          "contradiction": "Öncül hipotezi yanlışlar."
+        }
+      },
+      "en": {
+        "desc": {
+          "entailment": "The premise confirms the hypothesis.",
+          "neutral": "The premise is not enough to decide about the hypothesis.",
+          "contradiction": "The premise shows that the hypothesis is false."
+        }
+      }
+    },
+    {
+      "id": "crit-2",
+      "component": "criteria",
+      "tr": {
+        "desc": {
+          "entailment": "Öncül doğruysa hipotez de kesinlikle doğrudur.",
+          "neutral": "Öncül doğruysa hipotez doğru da olabilir, yanlış da.",
+          "contradiction": "Öncül doğruysa hipotez kesinlikle yanlıştır."
+        }
+      },
+      "en": {
+        "desc": {
+          "entailment": "If the premise is true, the hypothesis must also be true.",
+          "neutral": "If the premise is true, the hypothesis could be either true or false.",
+          "contradiction": "If the premise is true, the hypothesis must be false."
+        }
+      }
+    },
+    {
+      "id": "crit-3",
+      "component": "criteria",
+      "tr": {
+        "desc": {
+          "entailment": "Hipotezdeki bilgi öncülde açıkça yer alır ya da öncülden mantıksal olarak çıkarılabilir.",
+          "neutral": "Hipotez öncülde olmayan yeni bir bilgi ekler; öncül bu bilgiyi ne doğrular ne de yalanlar.",
+          "contradiction": "Hipotez öncülde söylenenle bağdaşmaz; biri doğruysa öteki yanlış olmak zorundadır."
+        }
+      },
+      "en": {
+        "desc": {
+          "entailment": "The information in the hypothesis is stated in the premise or can be logically inferred from it.",
+          "neutral": "The hypothesis adds new information that is not in the premise; the premise neither confirms nor denies it.",
+          "contradiction": "The hypothesis is incompatible with what the premise says; if one is true, the other must be false."
+        }
+      }
+    },
+    {
+      "id": "crit-4",
+      "component": "criteria",
+      "tr": {
+        "desc": {
+          "entailment": "Öncülü okuyan biri hipotezin doğru olduğundan emin olur.",
+          "neutral": "Öncülü okuyan biri hipotezin doğru olup olmadığını bilemez.",
+          "contradiction": "Öncülü okuyan biri hipotezin yanlış olduğundan emin olur."
+        }
+      },
+      "en": {
+        "desc": {
+          "entailment": "Someone who reads the premise would be sure that the hypothesis is true.",
+          "neutral": "Someone who reads the premise could not tell whether the hypothesis is true.",
+          "contradiction": "Someone who reads the premise would be sure that the hypothesis is false."
+        }
+      }
+    },
+    {
+      "id": "opt-1",
+      "component": "options",
+      "tr": {
+        "names": {
+          "entailment": "evet",
+          "neutral": "belki",
+          "contradiction": "hayır"
+        }
+      },
+      "en": {
+        "names": {
+          "entailment": "yes",
+          "neutral": "maybe",
+          "contradiction": "no"
+        }
+      }
+    },
+    {
+      "id": "opt-2",
+      "component": "options",
+      "tr": {
+        "names": {
+          "entailment": "A",
+          "neutral": "B",
+          "contradiction": "C"
+        }
+      },
+      "en": {
+        "names": {
+          "entailment": "A",
+          "neutral": "B",
+          "contradiction": "C"
+        }
+      }
+    },
+    {
+      "id": "opt-3",
+      "component": "options",
+      "tr": {
+        "order": [
+          "contradiction",
+          "neutral",
+          "entailment"
+        ]
+      },
+      "en": {
+        "order": [
+          "contradiction",
+          "neutral",
+          "entailment"
+        ]
+      }
+    }
+  ]
+}
