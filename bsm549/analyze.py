@@ -9,6 +9,8 @@ Tanımlar
   karar değişimi: varyanttaki karar, aynı örnekte temel prompt'un kararından farklı mı (bileşen bazında ortalama)
   ECE           : 10 eşit aralıklı kutu, güven = Jev/Laya'da en yüksek olasılık, Gemini'de sözel güven/100
   Brier (üst)   : (güven − doğru_mu)^2 ortalaması; tüm modellerde aynı tanım
+  makro-F1      : her varyantta sınıf başına F1'in ortalaması (sınıflar = görevin altın etiketleri), sonra 12 varyantın
+                  ortalaması, en küçüğü ve en büyüğü
 """
 import argparse
 import json
@@ -73,6 +75,28 @@ def summarize(df):
     return spread, flips, cal, cost
 
 
+def f1_macro(gold, pred, labels):
+    fs = []
+    for lab in labels:
+        tp = ((pred == lab) & (gold == lab)).sum()
+        fp = ((pred == lab) & (gold != lab)).sum()
+        fn = ((pred != lab) & (gold == lab)).sum()
+        p = tp / (tp + fp) if tp + fp else 0.0
+        r = tp / (tp + fn) if tp + fn else 0.0
+        fs.append(2 * p * r / (p + r) if p + r else 0.0)
+    return float(np.mean(fs))
+
+
+def macro_f1(df):
+    keys = ["model", "task", "cond"]
+    labels = {t: sorted(g.gold.unique()) for t, g in df.groupby("task")}
+    per = df.groupby(keys + ["variant"]).apply(
+        lambda g: f1_macro(g.gold.values, g.pred.values, labels[g.name[1]]), include_groups=False).unstack("variant")
+    acc = df.groupby(keys).correct.mean()
+    return pd.DataFrame({"doğruluk": acc, "makro_f1": per.mean(axis=1), "f1_min": per.min(axis=1),
+                         "f1_max": per.max(axis=1), "f1_yayılım": per.max(axis=1) - per.min(axis=1)})
+
+
 def noise():
     """Gürültü tabanı: temel prompt aynen tekrarlandığında karar ne sıklıkla değişiyor (repeat>0 vs repeat 0)."""
     con = S.connect()
@@ -98,6 +122,8 @@ def main():
     print("\n## Doğruluk ve varyantlar arası yayılım\n", spread)
     print("\n## Temel prompt'a göre karar değişimi (bileşen bazında)\n", flips)
     print("\n## Kalibrasyon\n", cal)
+    f1 = macro_f1(df)
+    print("\n## Makro-F1 (12 varyant)\n", f1)
     print("\n## Maliyet ve hata\n", cost)
     nz = noise()
     print("\n## Gürültü tabanı (temel prompt tekrarı)\n", nz)
@@ -106,7 +132,7 @@ def main():
     if len(errs):
         print("\n## Hatalar\n", errs.head(20))
     tag = f"_n{a.items}" if a.items else ""
-    for name, t in (("yayilim", spread), ("karar_degisimi", flips), ("kalibrasyon", cal)):
+    for name, t in (("yayilim", spread), ("karar_degisimi", flips), ("kalibrasyon", cal), ("makro_f1", f1)):
         t.to_csv(OUT / f"{name}{tag}.csv")
 
 
